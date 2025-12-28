@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="/css/dashboard.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <main>
+      <section class="dashboard">
+        <div class="dashabord-grid">
+          <div class="row-1">
+            <div class="content-row-1">
+              <div class="heading">
+                <div class="logo">
+                  <img src="/images/logo.png" alt="logo" />
+                </div>
+                <nav>
+                  <ul>
+                    <li>
+                      <span><i class="fa-solid fa-house"></i></span>
+                      <a href="#">Tableau de board</a>
+                    </li>
+                    <li>
+                      <span><i class="fa-solid fa-book"></i></span
+                      ><a href="#">Cours de cuisine</a>
+                    </li>
+                    <li>
+                      <span><i class="fa-solid fa-tag"></i></span
+                      ><a href="#">Catégories</a>
+                    </li>
+                    <li class="rest">
+                      <span><i class="fa-solid fa-building"></i></span
+                      ><a href="#">Restaurants</a>
+                    </li>
+                    <li>
+                      <span><i class="fa-solid fa-building"></i></span
+                      ><a href="#">Traiteurs</a>
+                    </li>
+                    <li>
+                      <span><i class="fa-solid fa-star"></i></span
+                      ><a href="#">Avis</a>
+                    </li>
+                  </ul>
+                </nav>
+              </div>
+              <div class="footer-dash">
+                <hr class="line" />
+                <button>
+                  <span
+                    ><i class="fa-solid fa-arrow-right-from-bracket"></i></span
+                  >Retour à l'accueil
+                </button>
+                <hr class="line" />
+                <button>
+                  <span
+                    ><i class="fa-solid fa-arrow-right-from-bracket"></i></span
+                  >Déconnexion
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="row-2">
+            <div class="content-row-2">
+              <div class="container">
+                <div class="en-tete">
+                  <div class="title-para">
+                    <h2>Restaurants</h2>
+                    <p>Gérez les restaurants de la plateforme</p>
+                  </div>
+                  <div class="btn-sub">
+                    <button>Ajouter un restaurants</button>
+                  </div>
+                </div>
+                <div class="slt-filter">
+                  <label>Zone</label>
+                  <div class="slt-container">
+                    <select>
+                      <option>Toutes les zones</option>
+                    </select>
+                    <button>Filter</button>
+                  </div>
+                </div>
+                <!-- table -->
+                <div class="table-section">
+                  <table>
+                    <thead>
+                      <tr>
+                        <th scope="col">Nom</th>
+                        <th scope="col">Email</th>
+                        <th scope="col">Zone</th>
+                        <th scope="col">Statut</th>
+                        <th scope="col">Actions</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <th scope="row">
+                          <div class="feat">
+                            <img
+                              src="https://lh3.googleusercontent.com/p/AF1QipPCYwF0PbsOpXThgVHKjJQQmN54uj3DrYRbPBPK=w113-h113-n-k-no"
+                              alt="djolof"
+                            />
+                            <h3>Le Djoloff</h3>
+                          </div>
+                        </th>
+                        <td>contact@ledjoloff.sn</td>
+                        <td>Plateau</td>
+                        <td class="clr">En attente</td>
+                        <td>
+                          <button>Modifier</button>
+                          <button>Supprimer</button>
+                        </td>
+                      </tr>
+
+                      <tr>
+                        <th scope="row">
+                          <div class="feat">
+                            <img
+                              src="https://lh3.googleusercontent.com/p/AF1QipPCYwF0PbsOpXThgVHKjJQQmN54uj3DrYRbPBPK=w113-h113-n-k-no"
+                              alt="djolof"
+                            />
+                            <h3>Chez Loutcha</h3>
+                          </div>
+                        </th>
+                        <td>contact@chezloutcha.sn</td>
+                        <td>Plateau</td>
+                        <td class="clr">En attente</td>
+                        <td>
+                          <button>Modifier</button>
+                          <button>Supprimer</button>
+                        </td>
+                      </tr>
+
+                      <tr>
+                        <th scope="row">
+                          <div class="feat">
+                            <img
+                              src="https://lh3.googleusercontent.com/p/AF1QipPCYwF0PbsOpXThgVHKjJQQmN54uj3DrYRbPBPK=w113-h113-n-k-no"
+                              alt="djolof"
+                            />
+                            <h3>Le Thiossane</h3>
+                          </div>
+                        </th>
+                        <td>contact@lethiossane.sn</td>
+                        <td>Medina</td>
+                        <td class="clr-vert">Vérifié</td>
+                        <td>
+                          <button>Modifier</button>
+                          <button>Supprimer</button>
+                        </td>
+                      </tr>
+
+                      <tr>
+                        <th scope="row">
+                          <div class="feat">
+                            <img
+                              src="https://lh3.googleusercontent.com/p/AF1QipPCYwF0PbsOpXThgVHKjJQQmN54uj3DrYRbPBPK=w113-h113-n-k-no"
+                              alt="djolof"
+                            />
+                            <h3>Sushi Dakar</h3>
+                          </div>
+                        </th>
+                        <td>contact@sushidakar.sn</td>
+                        <td>Almadies</td>
+                        <td class="clr-vert">Vérifié</td>
+                        <td>
+                          <button>Modifier</button>
+                          <button>Supprimer</button>
+                        </td>
+                      </tr>
+
+                      <tr>
+                        <th scope="row">
+                          <div class="feat">
+                            <img
+                              src="https://lh3.googleusercontent.com/p/AF1QipPCYwF0PbsOpXThgVHKjJQQmN54uj3DrYRbPBPK=w113-h113-n-k-no"
+                              alt="djolof"
+                            />
+                            <h3>Amanda Larson</h3>
+                          </div>
+                        </th>
+                        <td>wdes@fmailinator.com</td>
+                        <td>Aut dignissimos iure</td>
+                        <td class="clr">En attente</td>
+                        <td>
+                          <button>Modifier</button>
+                          <button>Supprimer</button>
+                        </td>
+                      </tr>
+
+                      <tr>
+                        <th scope="row">
+                          <div class="feat">
+                            <img
+                              src="https://lh3.googleusercontent.com/p/AF1QipPCYwF0PbsOpXThgVHKjJQQmN54uj3DrYRbPBPK=w113-h113-n-k-no"
+                              alt="djolof"
+                            />
+                            <h3>Mara Knight</h3>
+                          </div>
+                        </th>
+                        <td>t.odyrukaz@fmailinator.com</td>
+                        <td>Possimus quis moles</td>
+                        <td class="clr">En attente</td>
+                        <td>
+                          <button>Modifier</button>
+                          <button>Supprimer</button>
+                        </td>
+                      </tr>
+
+                      <tr>
+                        <th scope="row">
+                          <div class="feat">
+                            <img
+                              src="https://lh3.googleusercontent.com/p/AF1QipPCYwF0PbsOpXThgVHKjJQQmN54uj3DrYRbPBPK=w113-h113-n-k-no"
+                              alt="djolof"
+                            />
+                            <h3>Joan Salinas</h3>
+                          </div>
+                        </th>
+                        <td>tqodizet@fmailinator.com</td>
+                        <td>Amet voluptatum ips</td>
+                        <td class="clr">En attente</td>
+                        <td>
+                          <button>Modifier</button>
+                          <button>Supprimer</button>
+                        </td>
+                      </tr>
+
+                      <tr>
+                        <th scope="row">
+                          <div class="feat">
+                            <img
+                              src="https://lh3.googleusercontent.com/p/AF1QipPCYwF0PbsOpXThgVHKjJQQmN54uj3DrYRbPBPK=w113-h113-n-k-no"
+                              alt="djolof"
+                            />
+                            <h3>Serenna Thornton</h3>
+                          </div>
+                        </th>
+                        <td>mhrosahn@fmailinator.com</td>
+                        <td>Reprehenderit volupt</td>
+                        <td class="clr">En attente</td>
+                        <td>
+                          <button>Modifier</button>
+                          <button>Supprimer</button>
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

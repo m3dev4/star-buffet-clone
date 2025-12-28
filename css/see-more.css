@@ -1,0 +1,408 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  overflow-x: hidden;
+}
+
+/* Header style */
+
+:root {
+  --primary: #e65100;
+  --secondary: #ffb300;
+  --tertiary: #fff3e0;
+  --bg-primary: #fcf0ba;
+  --auth-login: 17px;
+}
+
+body {
+  background-color: var(--bg-primary);
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  width: 100%;
+  position: sticky;
+  top: 0;
+  background: #ffffff;
+  z-index: 1;
+}
+
+.logo img {
+  max-width: 90px;
+}
+
+nav ul {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+
+nav ul li {
+  list-style: none;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #000;
+  font-size: 15px;
+  position: relative;
+}
+
+nav ul li a::after {
+  content: "";
+  display: block;
+  transform: scaleX(0);
+  transition: all 0.5s ease-in-out;
+  border-bottom: solid var(--primary);
+}
+
+nav ul li a:hover::after {
+  transform: scaleX(1);
+  padding: 10px 0;
+}
+
+header .btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 17px;
+}
+
+header .btn button:nth-child(1) {
+  border: none;
+  background: none;
+  font-size: 15px;
+}
+
+header .btn button:nth-child(2) {
+  padding: 5px 13px;
+  background: var(--primary);
+  outline: none;
+  border: none;
+  color: #fff;
+  border-radius: 7px;
+}
+
+.sec-hero {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  background: url(/images/veg.jpg) no-repeat;
+  background-size: cover;
+  background-position: center;
+  height: 360px;
+  width: 95%;
+  position: relative;
+  margin-top: 50px;
+  border-radius: 14px;
+}
+
+.overlay {
+  position: absolute;
+  height: 70%;
+  width: 100%;
+  bottom: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0));
+}
+
+.badge {
+  position: absolute;
+  left: 50px;
+  bottom: 14px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.check {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.rating i {
+  color: var(--secondary);
+}
+
+.check svg {
+  color: #67c98d;
+}
+
+.badge span {
+  color: #fff;
+}
+
+.grid-section {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.grid-col {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  grid-template-rows: repeat(4, 1fr);
+  gap: 8px;
+  padding: 12px 40px;
+}
+
+.col-1 {
+  grid-column: span 4 / span 3;
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  flex-direction: column;
+}
+
+.col-2 {
+  grid-column: span 4 / span 4;
+  grid-column-start: 1;
+  grid-row-start: 2;
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  flex-direction: column;
+}
+
+.col-3 {
+  grid-column: span 4 / span 4;
+  grid-column-start: 1;
+  grid-row-start: 3;
+}
+
+.col-4 {
+  grid-column: span 2 / span 2;
+  grid-column-start: 5;
+  grid-row-start: 1;
+}
+
+.col-5 {
+  grid-column: span 2 / span 2;
+  grid-column-start: 5;
+  grid-row-start: 2;
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  flex-direction: column;
+}
+
+.col-6 {
+  grid-column: span 2 / span 2;
+  grid-column-start: 5;
+  grid-row-start: 3;
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  flex-direction: column;
+}
+
+.col-7 {
+  grid-column: span 2 / span 2;
+  grid-column-start: 5;
+  grid-row-start: 4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  background: #fff;
+  width: 100%;
+  height: auto;
+  padding: 0 20px;
+  padding-top: 10px;
+  border-radius: 9px;
+}
+
+.card h2 {
+  color: #2b2b2b;
+  font-size: 19px;
+}
+
+.spec-langue span {
+  font-size: 14px;
+  padding: 0 9px;
+  background-color: #f2f3f5;
+  border-radius: 14px;
+}
+
+.purpose {
+  display: flex;
+  gap: 17px;
+  align-items: start;
+  justify-content: space-around;
+  padding: 10px 0;
+}
+
+.left,
+.right {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.mg,
+.cok,
+.birth,
+.cook {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.mg .cok .birth .cook,
+i {
+  color: #67c98d;
+}
+
+.ctn {
+  display: flex;
+  flex-direction: column;
+}
+
+.col-7 button {
+  height: 41px;
+  width: 307px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background-color: #5247e6;
+  color: #fff;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.langues span {
+  font-size: 14px;
+  padding: 0 9px;
+  background-color: #f2f3f5;
+  border-radius: 14px;
+}
+
+.loc,
+.tel,
+.env {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+}
+.col-4 .ctn .loc i {
+  color: #69707a;
+}
+.col-4 .ctn .tel i {
+  color: #69707a;
+}
+.col-4 .ctn .env i {
+  color: #69707a;
+}
+
+.ext {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  padding: 14px 0;
+}
+
+.col-5 .ext i {
+  color: #69707a;
+}
+
+.col-7 button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+}
+
+.col-7 button i {
+  color: #fafafa;
+}
+
+/*  Footer*/
+
+footer {
+  width: 100%;
+  position: relative;
+  height: 100%;
+  background-color: #191e2b;
+  margin-top: 33px;
+}
+
+.rows-footer {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  align-items: flex-start;
+  padding: 14px 0;
+}
+
+.row-footer {
+  display: flex;
+  flex-direction: column;
+}
+
+.row-footer li {
+  list-style: none;
+}
+
+.li-row li a {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  align-items: start;
+  padding: px 0;
+  font-size: 14px;
+  color: #a6aaaa;
+}
+
+.row-footer h4 {
+  color: #fff;
+}
+
+.li-row li span i {
+  color: #a6aaaa;
+  font-size: 17px;
+  cursor: pointer;
+}
+
+.copyright {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin-top: 10px;
+  padding: 10px 0;
+}
+
+.line {
+  height: 1px;
+  width: 85%;
+  background: #8d8b8a;
+}
+
+.copyright span {
+  padding: 15px 0;
+  color: #8d8b8a;
+  font-size: 14px;
+}
