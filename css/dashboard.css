@@ -236,7 +236,7 @@ th {
   max-width: 30px;
 }
 
-.feat h3 {
+.feat .name-restaurant {
   font-size: 12px;
   color: #000;
 }
