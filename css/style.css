@@ -109,6 +109,7 @@ main {
   height: 490px;
   width: 100%;
   position: relative;
+  flex-wrap: wrap;
 }
 
 .overlay {
@@ -174,6 +175,7 @@ main {
   justify-content: center;
   padding: 50px 0;
   height: 200px;
+  flex-wrap: wrap;
 }
 
 .bento-grid .rows-box {
@@ -262,7 +264,7 @@ p {
   display: flex;
   flex-direction: column;
   gap: 10px;
-  box-shadow: 8px 7px 0px -4px rgba(0,0,0,0.1);
+  box-shadow: 8px 7px 0px -4px rgba(0, 0, 0, 0.1);
 }
 
 .grid-span .row-span-1 h3,
@@ -295,7 +297,6 @@ p {
   gap: 5px;
 }
 
-
 /* section 3 */
 
 .section-3 {
@@ -305,9 +306,7 @@ p {
   height: 400px;
   width: 100%;
   flex-direction: column;
-
 }
-
 
 .section-3 {
   width: 100%;
@@ -417,7 +416,6 @@ iframe {
   border: none;
 }
 
-
 .section-4 h2 {
   font-size: 24px;
   font-weight: 600;
@@ -476,7 +474,6 @@ iframe {
   color: #fff;
   margin-top: -10px;
   padding: 10px 0;
-
 }
 
 .cta-content button {
@@ -501,15 +498,14 @@ footer {
   height: 100%;
   width: 100%;
   position: relative;
- 
 }
 
 .container-footer {
   position: absolute;
   width: 100%;
   bottom: 0;
-   background-color: #121929;
-   padding: 50px 0;
+  background-color: #121929;
+  padding: 50px 0;
 }
 
 .rows {
@@ -517,6 +513,7 @@ footer {
   justify-content: space-around;
   align-items: center;
   align-items: flex-start;
+  flex-wrap: wrap;
 }
 
 .row-span {
@@ -563,11 +560,115 @@ footer {
   height: 1px;
   width: 85%;
   background: #8d8b8a;
-  
 }
 
 .copyright span {
   padding: 15px 0;
   color: #8d8b8a;
   font-size: 14px;
+}
+
+@media screen and (max-width: 768px) {
+  header nav,
+  header .btn {
+    display: none;
+  }
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    width: 100%;
+  }
+  .hero-content-box {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    width: 100%;
+    display: flex;
+  }
+  .img-bdg img {
+    max-width: 300px;
+    max-height: 200px;
+  }
+  .hero-text-box {
+    padding: 0 17px;
+  }
+  .bento-grid {
+    height: auto;
+  }
+  .bento-grid .rows-box {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    padding: 0 3px;
+  }
+  .section-2 .container {
+    padding: 0 0;
+  }
+  .section-2 .container .ctn p {
+    padding: 0 10px;
+  }
+  .grid-span {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    width: 100%;
+  }
+  .section-4 iframe {
+    max-width: 375px;
+    max-height: 275px;
+  }
+  .section-3 {
+    padding: 0;
+    height: auto;
+  }
+  .section-3 .container {
+    max-width: 100%;
+  }
+  .testimonials-grid {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  #last-section .cta {
+    height: auto;
+    width: 100%;
+  }
+  .cta .cta-content {
+    margin-top: -50px;
+  }
+
+  .cta-content h2 {
+    font-size: 20px;
+    width: 80%;
+  }
+
+  .cta-content p {
+    text-align: center;
+  }
+  footer {
+    height: 100%;
+    width: 100%;
+    position: relative;
+
+    background-color: #121929;
+  }
+
+  .container-footer {
+    position: relative;
+    width: 100%;
+    bottom: 0;
+  
+    padding: 50px 0;
+  }
+  .rows {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+  }
 }

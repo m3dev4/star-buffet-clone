@@ -406,3 +406,257 @@ footer {
   color: #8d8b8a;
   font-size: 14px;
 }
+
+/* Responsive Mobile */
+@media screen and (max-width: 768px) {
+  /* Header Mobile */
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 15px;
+    width: 100%;
+  }
+
+  header nav,
+  header .btn {
+    display: none;
+  }
+
+  .logo img {
+    max-width: 60px;
+  }
+
+  /* Hero Section Mobile */
+  .sec-hero {
+    padding: 0 15px;
+  }
+
+  .hero {
+    width: 100%;
+    height: 250px;
+    margin-top: 20px;
+    border-radius: 10px;
+  }
+
+  .badge {
+    left: 15px;
+    bottom: 10px;
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+
+  .rating {
+    gap: 5px;
+  }
+
+  .rating i {
+    font-size: 14px;
+  }
+
+  .rating span {
+    font-size: 14px;
+  }
+
+  .check {
+    gap: 3px;
+  }
+
+  .check svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  .check span {
+    font-size: 12px;
+  }
+
+  /* Grid Section Mobile */
+  .grid-section {
+    padding: 20px 0;
+  }
+
+  .grid-col {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    gap: 15px;
+    padding: 0 15px;
+  }
+
+  .col-1,
+  .col-2,
+  .col-3,
+  .col-4,
+  .col-5,
+  .col-6,
+  .col-7 {
+    grid-column: span 1;
+    grid-column-start: 1;
+    grid-row-start: auto;
+  }
+
+  .card {
+    padding: 20px;
+  }
+
+  .card h2 {
+    font-size: 18px;
+    margin-bottom: 10px;
+  }
+
+  .card p {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  /* Col-1 A propos */
+  .col-1 {
+    padding-bottom: 20px;
+  }
+
+  /* Col-2 Spécialités */
+  .spec-langue {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .spec-langue span {
+    font-size: 13px;
+    padding: 6px 12px;
+  }
+
+  /* Col-3 Services proposés */
+  .purpose {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .left,
+  .right {
+    width: 100%;
+  }
+
+  .mg,
+  .cok,
+  .birth,
+  .cook {
+    gap: 8px;
+    padding: 5px 0;
+  }
+
+  .mg i,
+  .cok i,
+  .birth i,
+  .cook i {
+    font-size: 14px;
+  }
+
+  .mg span,
+  .cok span,
+  .birth span,
+  .cook span {
+    font-size: 14px;
+  }
+
+  /* Col-4 Contact */
+  .ctn {
+    gap: 12px;
+  }
+
+  .loc,
+  .tel,
+  .env {
+    gap: 12px;
+    padding: 5px 0;
+  }
+
+  .col-4 .ctn .loc i,
+  .col-4 .ctn .tel i,
+  .col-4 .ctn .env i {
+    font-size: 16px;
+  }
+
+  .loc p,
+  .tel p,
+  .env p {
+    font-size: 14px;
+  }
+
+  /* Col-5 Expérience */
+  .ext {
+    gap: 12px;
+    padding: 10px 0;
+  }
+
+  .col-5 .ext i {
+    font-size: 16px;
+  }
+
+  .ext span {
+    font-size: 14px;
+  }
+
+  /* Col-6 Langues parlées */
+  .langues {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .langues span {
+    font-size: 13px;
+    padding: 6px 12px;
+  }
+
+  /* Col-7 Bouton Contacter */
+  .col-7 {
+    padding: 20px;
+  }
+
+  .col-7 button {
+    width: 100%;
+    height: 50px;
+    font-size: 16px;
+  }
+
+  .col-7 button i {
+    font-size: 18px;
+  }
+
+  /* Footer Mobile */
+  .rows-footer {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px 15px;
+    gap: 20px;
+  }
+
+  .row-footer {
+    width: 100%;
+  }
+
+  .row-footer h4 {
+    margin-bottom: 10px;
+    font-size: 16px;
+  }
+
+  .li-row li {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .li-row li a {
+    font-size: 13px;
+  }
+
+  .copyright {
+    padding: 15px;
+  }
+
+  .copyright span {
+    font-size: 12px;
+    text-align: center;
+  }
+}

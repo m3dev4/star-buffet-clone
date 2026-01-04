@@ -156,6 +156,7 @@ header .btn button:nth-child(2) {
   display: flex;
   align-items: center;
   gap: 17px;
+  flex-wrap: wrap;
 }
 
 .rows h2 {
@@ -206,7 +207,6 @@ select {
   border-radius: 6px;
   outline: none;
   margin-top: 10px;
-
 }
 
 .section-filter .btn button:nth-child(1) {
@@ -336,7 +336,6 @@ select {
   padding: 0 6px;
   font-size: 13px;
 }
-
 
 .tel {
   margin-top: 12px;
@@ -504,4 +503,277 @@ footer {
   padding: 15px 0;
   color: #8d8b8a;
   font-size: 14px;
+}
+
+/* Responsive Mobile */
+@media screen and (max-width: 768px) {
+  /* Header Mobile */
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 15px;
+    width: 100%;
+  }
+
+  header nav,
+  header .btn {
+    display: none;
+  }
+
+  .logo img {
+    max-width: 60px;
+  }
+
+  /* Hero Section Mobile */
+  #hero-traiteur .hero-traiteur {
+    height: 200px;
+    padding: 0 15px;
+  }
+
+  .hero-traiteur-text {
+    text-align: center;
+    width: 100%;
+  }
+
+  .hero-traiteur-text h1 {
+    font-size: 1.8rem;
+  }
+
+  .hero-traiteur-text p {
+    font-size: 0.9rem;
+    width: 100%;
+  }
+
+  /* Filter Section Mobile */
+  .section-filter {
+    height: auto;
+    padding: 20px 0;
+  }
+
+  .container {
+    padding: 0 15px;
+    margin-left: 0;
+  }
+
+  .rows {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .rows h2 {
+    font-size: 20px;
+  }
+
+  .flt {
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+  }
+
+  .row-span {
+    flex-direction: column;
+    width: 100%;
+    gap: 10px;
+  }
+
+  .row-1,
+  .row-2 {
+    width: 100%;
+  }
+
+  .row-1 select,
+  .row-2 select {
+    width: 100%;
+    padding: 15px;
+  }
+
+  .section-filter .btn {
+    flex-direction: column;
+    width: 100%;
+    gap: 10px;
+  }
+
+  .section-filter .btn button {
+    width: 100%;
+    margin-top: 0;
+  }
+
+  /* Cards Section Mobile */
+  .cards {
+    padding: 20px 15px;
+  }
+
+  .card-col {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .card-1,
+  .card-2 {
+    grid-column: span 1;
+    grid-row: span 1;
+    grid-row-start: auto;
+    flex-direction: column;
+    height: auto;
+    width: 100%;
+    padding: 20px;
+  }
+
+  .card {
+    height: auto;
+    width: 100%;
+    padding: 20px;
+  }
+
+  .ctn-row {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .img-badge {
+    width: 100%;
+  }
+
+  .img-badge img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 9px;
+  }
+
+  .img-badge span {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    margin: 0;
+    font-size: 12px;
+    padding: 5px 12px;
+  }
+
+  .section-filter .btn button:nth-child(2) {
+    display: inline;
+  }
+
+  .card-text {
+    width: 100%;
+    padding: 15px 0;
+  }
+
+  .card-text h3 {
+    font-size: 16px;
+    margin-bottom: 8px;
+  }
+
+  .card-text span {
+    font-size: 14px;
+  }
+
+  .spec {
+    margin: 10px 0;
+  }
+
+  .spec p {
+    font-size: 14px;
+    margin-bottom: 5px;
+  }
+
+  .fr,
+  .in,
+  .jp {
+    font-size: 12px;
+    padding: 4px 8px;
+    margin-right: 5px;
+  }
+
+  .tel {
+    font-size: 14px;
+    margin-top: 10px;
+  }
+
+  .last {
+    width: 100%;
+    position: relative;
+    margin-top: 15px;
+    display: flex;
+    justify-content: start;
+    align-items: start;
+  }
+
+  .last span {
+    position: relative;
+    margin: 0 0 10px 0;
+    font-size: 16px;
+  }
+
+  .last a {
+    width: 100%;
+  }
+
+  .last a button {
+    position: relative;
+    top: 0;
+    width: 100%;
+    margin: 0;
+    height: 45px;
+  }
+
+  /* CTA Section Mobile */
+  #cta .cta-container {
+    height: 250px;
+    margin: 30px 0;
+    padding: 0 15px;
+  }
+
+  #cta .cta-container h2 {
+    font-size: 24px;
+    line-height: 1.3;
+    text-align: center;
+  }
+
+  #cta .cta-container p {
+    font-size: 14px;
+    text-align: center;
+    padding: 10px 0;
+  }
+
+  #cta .cta-container button {
+    padding: 10px 20px;
+  }
+
+  #cta .cta-container button span {
+    font-size: 14px;
+  }
+
+  /* Footer Mobile */
+  .rows-footer {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px 15px;
+    gap: 20px;
+  }
+
+  .row-footer {
+    width: 100%;
+  }
+
+  .row-footer h4 {
+    margin-bottom: 10px;
+  }
+
+  .li-row li {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .copyright {
+    padding: 15px;
+  }
+
+  .copyright span {
+    font-size: 12px;
+    text-align: center;
+  }
 }

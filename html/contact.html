@@ -1,11 +1,188 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>contact</title>
-</head>
-<body>
-    
-</body>
+    <link rel="stylesheet" href="/css/contact.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <!-- header  -->
+    <header>
+      <div class="logo">
+        <img src="/images/logo.png" alt="logo" />
+      </div>
+      <nav>
+        <ul>
+          <li>
+            <a href="/html/index.html"> Accueil </a>
+          </li>
+          <li>
+            <a href=""> Restaurants </a>
+          </li>
+          <li>
+            <a href=""> Cours de Cuisine</a>
+          </li>
+          <li>
+            <a href="/html/traiteur.html"> Traiteurs</a>
+          </li>
+          <li class="ctc">
+            <a href="" class="ctc-a">Contact</a>
+          </li>
+        </ul>
+      </nav>
+      <div class="btn">
+        <button>Connexion</button>
+        <button>Inscription</button>
+      </div>
+      <div class="hamb">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+      <!-- Formulaire section -->
+      <section class="form-content">
+        <div class="container">
+          <h2>Contactez-nous</h2>
+          <p>
+            Nous sommes là pour vous aider. N'hésitez pas à nous contacter pour
+            toute question ou suggestion.
+          </p>
+
+          <div class="form-container">
+            <form>
+              <div class="info-personal">
+                <div class="first-name">
+                  <label>Prénom</label>
+                  <input type="text" />
+                </div>
+                <div class="last-name">
+                  <label>Nom</label>
+                  <input type="text" />
+                </div>
+              </div>
+              <div class="email">
+                <label>Email</label>
+                <input type="text" />
+              </div>
+              <div class="num">
+                <label>Numéro de téléphone</label>
+                <input type="text" />
+              </div>
+              <div class="message">
+                <label>Message</label>
+                <textarea cols="" rows="5"></textarea>
+              </div>
+              <div class="btn-submit">
+                <button>
+                  <i class="fa-solid fa-envelope"></i> <span>Envoyer</span>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="cards-sections">
+        <div class="cards">
+          <div class="card-1 card">
+            <div class="col-span span-tel">
+              <div class="content-icone">
+                <i class="fa-solid fa-phone"></i>
+              </div>
+              <span>Téléphone</span>
+              <p>+221 xx xxx xx xx</p>
+            </div>
+          </div>
+          <div class="card-2 card">
+            <div class="col-span span-email">
+              <div class="content-icone">
+                <i class="fa-solid fa-envelope"></i>
+              </div>
+              <span>Email</span>
+              <p>contact@startbuffet.sn</p>
+            </div>
+          </div>
+          <div class="card-3 card">
+            <div class="col-span span-locate">
+              <div class="content-icone">
+                <i class="fa-solid fa-location"></i>
+              </div>
+              <span>Adresse</span>
+              <p>Dakar, Sénégal</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- footer -->
+    <footer>
+      <div class="container-footer">
+        <div class="rows-footer">
+          <div class="row-footer">
+            <h4>A propos</h4>
+            <ul class="li-row">
+              <li>
+                <a href="">Qui sommes-nous</a>
+                <a href="">Contact</a>
+                <a href="">Mentions légales</a>
+                <a href="">Politique de Confidentialité</a>
+              </li>
+            </ul>
+          </div>
+          <div class="row-footer">
+            <h4>Services</h4>
+            <ul class="li-row">
+              <li>
+                <a href="">Traiteurs</a>
+                <a href="">Restaurants</a>
+                <a href="">Cours de cuisine</a>
+              </li>
+            </ul>
+          </div>
+          <div class="row-footer">
+            <h4>Espace Pro</h4>
+            <ul class="li-row">
+              <li>
+                <a href="">Devenir partenaire</a>
+                <a href="">Connexion</a>
+                <a href="">FAQ Professionnels</a>
+              </li>
+            </ul>
+          </div>
+          <div class="row-footer">
+            <h4>Contact</h4>
+            <ul class="li-row">
+              <li>
+                <a href="">Star Buffet</a>
+                <a href="">Dakar, Sénégal</a>
+                <br />
+                <a href="">Tél:+221 77 000 00 00</a>
+                <a href="">Email:contact@startbuff.com</a>
+                <br />
+                <span>
+                  <i class="fa-brands fa-facebook"></i>
+                  <i class="fa-brands fa-instagram"></i>
+                </span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="copyright">
+        <div class="line"></div>
+        <span>&copy; 2025 Star Buffet.Tout droits réservés.</span>
+      </div>
+    </footer>
+  </body>
 </html>
